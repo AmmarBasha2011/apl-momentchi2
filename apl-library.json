@@ -1,0 +1,20 @@
+{
+  "name": "momentchi2",
+  "package": "momentchi2",
+  "version": "1.0.0",
+  "title": "مكتبة momentchi2 — مكتبة momentchi2 للغة APL للغة APL",
+  "description": "مكتبة momentchi2 للغة APL. كلمات عربية للغة APL تلف حزمة momentchi2.",
+  "entry": "momentchi2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "momentchi2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "momentchi2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-momentchi2"
+}
