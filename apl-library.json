@@ -3,7 +3,7 @@
  "package": "momentchi2",
  "version": "1.0.0",
  "title": "مكتبة momentchi2 للغة APL",
- "description": "مكتبة momentchi2 للغة APL. كلمات عربية للغة APL تلف حزمة momentchi2.",
+ "description": "حساب التوزيع التراكمي لمجموع مربّعات كاي الموزونة بأسماء عربية: طرق SW وLPB4 وHBE.",
  "entry": "momentchi2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
